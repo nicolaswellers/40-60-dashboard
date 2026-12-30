@@ -1,0 +1,6 @@
+# only these files may ever be added
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
