@@ -1,4 +1,4 @@
-# 40/60 book
+# Portfolio
 
 **[Open the dashboard](https://nicolaswellers.github.io/40-60-dashboard/)**
 
